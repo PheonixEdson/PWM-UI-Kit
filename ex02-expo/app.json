@@ -20,7 +20,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.marciobueno.pwm20252"
+      "package": "com.pheonixedson.ex02expo"
     },
     "web": {
       "output": "static",
@@ -46,16 +46,11 @@
       "reactCompiler": true
     },
     "extra": {
-      "router": {},
-      "eas": {
-        "projectId": "32fea3ba-b828-4335-b45d-8b3afa00f484"
-      }
+      "router": {}
     },
+    "owner": "pheonixedson",
     "runtimeVersion": {
       "policy": "appVersion"
-    },
-    "updates": {
-      "url": "https://u.expo.dev/32fea3ba-b828-4335-b45d-8b3afa00f484"
     }
   }
 }
